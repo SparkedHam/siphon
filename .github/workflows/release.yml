@@ -29,6 +29,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Check the tag matches the version in package.json
+        shell: bash
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
       - run: npm ci
       - run: npm test
       - name: Build installers
