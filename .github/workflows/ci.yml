@@ -31,6 +31,8 @@ jobs:
       - run: npm test
       - name: Build the desktop app
         run: npm run build
+      - name: Package the desktop app (unpacked, no installer)
+        run: npx electron-builder --dir --publish never
       - name: Build the terminal UI
         run: npm run build:tui
       - name: Run the terminal UI bundle
