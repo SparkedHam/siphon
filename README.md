@@ -57,6 +57,8 @@ Siphon has been developed and tested on macOS. The Windows and Linux builds come
 
 Siphon does not bundle yt-dlp or ffmpeg. It uses the copies already on your computer (Homebrew, winget, scoop, apt and so on). If one is missing, it offers to download it into its own data folder: yt-dlp from the [official releases](https://github.com/yt-dlp/yt-dlp/releases), and ffmpeg from the [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) builds. Settings, Tools shows what is in use and can update yt-dlp.
 
+Both downloads are checked against a SHA-256 checksum before they are installed, and a file that does not match is discarded. yt-dlp is checked against the checksum list published with its release, and ffmpeg against checksums pinned in Siphon's source for the one ffmpeg release it uses. This catches a corrupted or swapped file; it cannot vouch for what the publishers themselves put in a release.
+
 YouTube needs a JavaScript runtime to unlock every format. Siphon picks one automatically (Deno or Node if installed, otherwise the one built into the app), and Settings, Tools lets you choose Deno, Node.js, Bun, QuickJS, the built-in one, a custom path, or none.
 
 ## Terminal UI
