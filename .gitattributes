@@ -1,0 +1,5 @@
+# Keep line endings consistent across macOS, Windows and Linux checkouts.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.icns binary

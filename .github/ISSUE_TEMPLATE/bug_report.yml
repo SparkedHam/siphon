@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in Siphon does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If a download fails, first check whether plain `yt-dlp <link>` fails the same way.
+        If it does, the problem is in yt-dlp or the site, and belongs at https://github.com/yt-dlp/yt-dlp/issues.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: frontend
+    attributes:
+      label: Which interface
+      options: [Desktop app, Terminal UI, Both]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system
+      placeholder: macOS 15.2 on Apple Silicon, Windows 11, Ubuntu 24.04 ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Siphon, yt-dlp and ffmpeg versions, and the JavaScript runtime in use. All are shown under Settings, Tools.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Download log
+      description: Open the failed download's log (the terminal icon in the app, `l` in the terminal UI) and paste it here. Remove anything private, such as cookies or account names.
+      render: text

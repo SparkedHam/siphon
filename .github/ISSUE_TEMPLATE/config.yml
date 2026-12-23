@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A site or video does not download
+    url: https://github.com/yt-dlp/yt-dlp/issues
+    about: Extraction problems that also happen with plain yt-dlp belong with the yt-dlp project.
