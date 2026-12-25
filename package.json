@@ -82,6 +82,7 @@
       "out/**/*",
       "package.json"
     ],
+    "afterPack": "scripts/after-pack.mjs",
     "mac": {
       "target": [
         {

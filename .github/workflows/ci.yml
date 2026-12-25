@@ -33,6 +33,12 @@ jobs:
         run: npm run build
       - name: Package the desktop app (unpacked, no installer)
         run: npx electron-builder --dir --publish never
+      - name: Run the packaged app with no display, and with --tui (Linux opens the terminal UI)
+        if: runner.os == 'Linux'
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          test "$(env -u DISPLAY -u WAYLAND_DISPLAY release/linux-unpacked/siphon --version)" = "$version"
+          test "$(DISPLAY=:0 release/linux-unpacked/siphon --tui --version)" = "$version"
       - name: Build the terminal UI
         run: npm run build:tui
       - name: Run the terminal UI bundle

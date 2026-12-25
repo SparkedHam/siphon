@@ -83,6 +83,8 @@ node siphon.mjs                  # open the terminal UI
 node siphon.mjs <url> [url ...]  # open with these links ready to download
 ```
 
+On Linux the `.deb` and the `.AppImage` include the terminal UI too. With no graphical display, such as over SSH, the `siphon` command opens it instead of the desktop app, and takes the same arguments. `siphon --tui` opens it even when there is a display.
+
 Every screen lists its keys in the footer. `n` starts a new download, `1` to `4` switch tabs, Esc goes back and `q` quits. It needs a terminal of at least 60 by 16, and honours `NO_COLOR`.
 
 ## Build from source

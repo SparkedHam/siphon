@@ -170,6 +170,13 @@ describe('command line', () => {
     expect(parseArgs(['--nope']).kind).toBe('error');
     expect(parseArgs(['not a link']).kind).toBe('error');
   });
+
+  it('accepts --tui, which the Linux launcher acts on, and does nothing with it', () => {
+    expect(parseArgs(['--tui'])).toEqual({ kind: 'run', urls: [] });
+    expect(parseArgs(['--tui', 'https://example.com/a'])).toEqual({ kind: 'run', urls: ['https://example.com/a'] });
+    expect(parseArgs(['--tui', '--version'])).toEqual({ kind: 'version' });
+    expect(parseArgs(['--', '--tui']).kind).toBe('error');
+  });
 });
 
 describe('options editor', () => {

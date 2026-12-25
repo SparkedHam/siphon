@@ -15,6 +15,8 @@ export function parseArgs(argv: string[]): ParsedArgs {
     if (!positionalOnly && arg.startsWith('-') && arg !== '-') {
       if (arg === '--help' || arg === '-h') return { kind: 'help' };
       if (arg === '--version' || arg === '-v' || arg === '-V') return { kind: 'version' };
+      // Asks the Linux launcher for the terminal UI. Here it is already running.
+      if (arg === '--tui') continue;
       return { kind: 'error', message: `Unknown option: ${arg}` };
     }
     const found = extractUrls(arg);
@@ -32,6 +34,7 @@ export function helpText(version: string): string {
     'Usage',
     '  siphon                     open the terminal UI',
     '  siphon <url> [more urls]   open with these links ready to download',
+    '  siphon --tui               open the terminal UI even where the desktop app would start',
     '  siphon --help              show this help',
     '  siphon --version           show the version',
     '',
