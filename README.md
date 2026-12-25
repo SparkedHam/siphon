@@ -3,6 +3,8 @@
 [![CI](https://github.com/SparkedHam/siphon/actions/workflows/ci.yml/badge.svg)](https://github.com/SparkedHam/siphon/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+**[siphonapp.net](https://siphonapp.net)** · [Download](https://siphonapp.net/download/) · [Supported sites](https://siphonapp.net/sites/)
+
 A download manager for [yt-dlp](https://github.com/yt-dlp/yt-dlp). Paste a link, pick a quality and a file type, and it handles the rest: a queue with pause and resume, playlists, presets, history, and every yt-dlp option when you want it.
 
 It comes as a desktop app for macOS, Windows and Linux, and as a full-screen terminal UI that works well over SSH. Both share the same settings, presets and history.
@@ -37,7 +39,7 @@ It comes as a desktop app for macOS, Windows and Linux, and as a full-screen ter
 
 ## Install
 
-Tagged versions have installers on the [Releases](https://github.com/SparkedHam/siphon/releases) page:
+The [download page](https://siphonapp.net/download/) has the installer for each system. Every tagged version is also on the [Releases](https://github.com/SparkedHam/siphon/releases) page:
 
 | System | File |
 | --- | --- |
