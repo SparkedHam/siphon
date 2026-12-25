@@ -1,7 +1,7 @@
 {
   "name": "siphon",
   "productName": "Siphon",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A download manager for yt-dlp with a desktop app and a terminal UI",
   "keywords": [
     "yt-dlp",
